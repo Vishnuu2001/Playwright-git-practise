@@ -1,0 +1,27 @@
+[
+  {
+    "userId": 1,
+    "title": "Playwright API Automation",
+    "body": "Learning Playwright API testing with TypeScript."
+  },
+  {
+    "userId": 2,
+    "title": "Data Driven Testing",
+    "body": "Executing API tests using JSON test data."
+  },
+  {
+    "userId": 3,
+    "title": "Contract Validation",
+    "body": "Validating JSON response using AJV schema."
+  },
+  {
+    "userId": 4,
+    "title": "CRUD Operations",
+    "body": "Performing Create, Read, Update and Delete operations."
+  },
+  {
+    "userId": 5,
+    "title": "Playwright Assertions",
+    "body": "Verifying API responses using Playwright expect assertions."
+  }
+]

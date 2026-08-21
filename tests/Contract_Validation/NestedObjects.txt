@@ -1,0 +1,51 @@
+{
+  "id":1,
+  "name":"Leanne Graham",
+  "address":{
+      "street":"Kulas Light",
+      "city":"Gwenborough"
+  }
+}
+
+export const schema = {
+
+ type: "object",
+
+ properties: {
+
+   id: {
+      type:"number"
+   },
+
+   name: {
+      type:"string"
+   },
+
+   address: {
+
+      type:"object",
+
+      properties: {
+
+         street: {
+            type:"string"
+         },
+
+         city: {
+            type:"string"
+         }
+      },
+
+      required:[
+          "street",
+          "city"
+      ]
+   }
+ },
+
+ required:[
+    "id",
+    "name",
+    "address"
+ ]
+};
